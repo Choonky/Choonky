@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=choonky%40mmsu%3A~%24+whoami;Renante+Burgos+Jr.+%7C+Instructor+I+%40+MMSU;Agentic+AI+%C2%B7+RAG+%C2%B7+Next.js+%C2%B7+Cybersecurity)](https://github.com/Choonky)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=choonky%40dev%3A~%24+whoami;Renante+Burgos+Jr.+%7C+Developer;Agentic+AI+%C2%B7+RAG+%C2%B7+Next.js+%C2%B7+Cybersecurity)](https://github.com/Choonky)
 
 <p>
   <a href="https://scholar.google.com/citations?user=vXp1qwgAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-0D1117?style=flat-square&logo=googlescholar&logoColor=4285F4" alt="Google Scholar"/></a>
@@ -10,7 +10,7 @@
 </div>
 
 ```text
-choonky@mmsu:~$ neofetch --profile
+choonky@dev:~$ neofetch --profile
 
    ____ _                      _
   / ___| |__   ___   ___ _ __ | | ___   _
@@ -20,7 +20,7 @@ choonky@mmsu:~$ neofetch --profile
                                      |___/
 
   user       :: Renante Burgos Jr. (@Choonky)
-  role       :: Instructor I @ Mariano Marcos State University
+  role       :: Developer
   web        :: Node.js · Next.js
   ai_systems :: Agentic AI · RAG
   data       :: SQL · PostgreSQL · Supabase · Firebase
@@ -30,7 +30,7 @@ choonky@mmsu:~$ neofetch --profile
 
 ---
 
-### `choonky@mmsu:~$ ls -la ./stack`
+### `choonky@dev:~$ ls -la ./stack`
 
 **Web & AI**
 
@@ -48,7 +48,7 @@ choonky@mmsu:~$ neofetch --profile
 
 ---
 
-### `choonky@mmsu:~$ ./stats.sh --user Choonky`
+### `choonky@dev:~$ ./stats.sh --user Choonky`
 
 <div align="center">
 
@@ -57,5 +57,5 @@ choonky@mmsu:~$ neofetch --profile
 </div>
 
 ```text
-choonky@mmsu:~$ _
+choonky@dev:~$ _
 ```
